@@ -19,4 +19,25 @@ hangouts meetong with assaf about "הצעת פרוייקט".
 **06.01.2019**<br/>
 gave in "הצעת פרוייקט"  to assaf.
 
+**until 03.02.2019**<br/>
+worked on creating a app (without GUI) that can read the data, apply the desired filters on it, and draw the results on the image.
+
+**04.02.2019**<br/>
+meeting with eitan at oddetect, we spoke about the project, my progress, and his more specific requiremrnts.
+
+**05.02.2019-07.02.2019**<br/>
+added Gui to app using tkinter.
+added file saving, and data refreshing options.
+
+**07.02.2019-11.02.2019**<br/>
+working on "דוח אלפא".
+
+**11.02.2019**<br/>
+hangouts meetong with assaf about "דוח אלפא".
+he said i ahall improve the problrm description, mavo, and my Expressionism.
+
+**12.02.2019 -?????**<br/>
+continue working on "דוח אלפא".
+
+
 
