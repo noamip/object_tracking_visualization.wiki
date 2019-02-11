@@ -1,5 +1,5 @@
 Welcome to the object_tracking_visualization wiki!<br/>
-This section is my personal diray. In this diary i will document my meetings (with Assaf My mentor, and eitan from oddetect company), code improvments (based on commits), etc...
+This section is my personal diray. In this diary i will document my meetings (with Assaf My mentor, and Eitan from oddetect company), code improvments (based on commits), etc...
 
 **11.12.2018**<br/>
 first meeting with eitan from ODDETECT,
