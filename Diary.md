@@ -5,7 +5,7 @@ This section is my personal diray. In this diary i will document my meetings (wi
 first meeting with eitan from ODDETECT,
 we spoke about his company and he offered me the project.
 
-**17.12.2018 -18.02.2018**<br/>
+**17.12.2018 -18.12.2018**<br/>
 research on how to use pandas, pickle  and csv files.
 check that i am able to load csv files, check they are in the right format, and read them as a data frame in pandas.
 
