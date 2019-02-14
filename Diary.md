@@ -33,7 +33,7 @@ added file saving, and data refreshing options.
 working on "דוח אלפא".
 
 **11.02.2019**<br/>
-hangouts meetong with assaf about "דוח אלפא".
+hangouts meeting with assaf about "דוח אלפא".
 he said i ahall improve the problrm description, mavo, and my Expressionism.
 
 **12.02.2019 -?????**<br/>
