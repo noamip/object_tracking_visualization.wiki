@@ -39,5 +39,9 @@ he said i ahall improve the problrm description, mavo, and my Expressionism.
 **12.02.2019 -?????**<br/>
 continue working on "דוח אלפא".
 
+**14.02.2019**<br/>
+made show fuction work grid on last image file, and not always on the original,
+organized code and added better documentation.
+
 
 
