@@ -36,12 +36,17 @@ working on "דוח אלפא".
 hangouts meeting with assaf about "דוח אלפא".
 he said i ahall improve the problrm description, mavo, and my Expressionism.
 
-**12.02.2019 -?????**<br/>
+**12.02.2019 -17.02.2018**<br/>
 continue working on "דוח אלפא".
 
 **14.02.2019**<br/>
 made show fuction work grid on last image file, and not always on the original,
 organized code and added better documentation.
+
+**16.02.2019-17.02.2019**<br/>
+worked on alpha version video.
+fixed bug in filter by area.
+
 
 
 
