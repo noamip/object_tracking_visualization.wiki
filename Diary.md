@@ -48,7 +48,7 @@ worked on alpha version video.
 fixed bug in filter by area.
 
 **14.03.2019**<br/>
-fixed bugs in refresh data, and when df is empty.
+fixed bugs in refresh data, and when df is empty.<br/>
 spoke to eitan about his requirements and bugs he found.
 
 
