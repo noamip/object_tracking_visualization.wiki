@@ -52,6 +52,6 @@ fixed bugs in refresh data, and when df is empty.<br/>
 spoke to eitan about his requirements and bugs he found.
 
 **17.03.2019-19.03.2018**<br/>
-trying to improve performances.
+trying to improve performances.<br/>
 researching about how to implement merging routes.
 
