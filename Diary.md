@@ -55,3 +55,6 @@ spoke to eitan about his requirements and bugs he found.
 trying to improve performances.<br/>
 researching about how to implement merging routes.
 
+**23.03.2019**<br/>
+worked on improoving performances.
+
