@@ -55,6 +55,9 @@ spoke to eitan about his requirements and bugs he found.
 trying to improve performances.<br/>
 researching about how to implement merging routes.
 
-**23.03.2019**<br/>
+**23.03.2019 - 26.03.2019**<br/>
 worked on improoving performances.
+
+**31.03.2019 - 01.04.2019**<br/>
+worked on merging routes.
 
