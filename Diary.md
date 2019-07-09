@@ -64,5 +64,11 @@ worked on merging routes.
 ### **given birth**
 
 **05.06.2019**<br/>
-fined the bug in merging, still working on it.
+found the bug in merging, still working on it.
+
+**up to 09.07.2019**<br/>
+still trying to add new points that connect the paths,
+tried using pickle.dump, or append to dataframe, or to csv file...
+nothing seems to work.
+
 
