@@ -71,4 +71,8 @@ still trying to add new points that connect the paths,
 tried using pickle.dump, or append to dataframe, or to csv file...
 nothing seems to work.
 
+**up to 24.07.2019**<br/>
+almost managed to merge correctly!
+most of the problem was because i didnt realize changes on the dataframe were returned in a new dataframe and not applied directly on it.
+
 
