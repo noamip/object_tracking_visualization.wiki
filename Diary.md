@@ -75,4 +75,7 @@ nothing seems to work.
 almost managed to merge correctly!
 most of the problem was because i didnt realize changes on the dataframe were returned in a new dataframe and not applied directly on it.
 
+**04.08.2019**<br/>
+added commenting, went over the code a bit.<br/>
+meetoing with assaf at 13:00.
 
