@@ -61,7 +61,7 @@ worked on improoving performances.
 **31.03.2019 - 01.04.2019**<br/>
 worked on merging routes.
 
-### **given birth**
+### **gave birth**
 
 **05.06.2019**<br/>
 found the bug in merging, still working on it.
